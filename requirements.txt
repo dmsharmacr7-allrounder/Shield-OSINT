@@ -1,0 +1,7 @@
+requests
+python-dotenv
+Pillow
+dnspython
+beautifulsoup4
+python-whois
+phonenumbers
